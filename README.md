@@ -27,7 +27,7 @@ Built with **HTML, CSS (Tailwind), and JavaScript**.
    git clone https://github.com/AayushJibhkate/vacuum-cleaner-simulation.git
    cd vacuum-cleaner-simulation
 
-2. Open `index.html` in any browser.
+2. Open `111st.html` in any browser.
 
 ---
 
